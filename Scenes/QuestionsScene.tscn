@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://b3ktrinsrjgf"]
+
+[ext_resource type="Script" uid="uid://ri5ujcqvjk7y" path="res://Script/ChooseQuestion.gd" id="1_ki1vj"]
+[ext_resource type="PackedScene" uid="uid://dd20qxungjlth" path="res://Scenes/QuestionButton.tscn" id="2_6oayo"]
+
+[node name="Control" type="Control" unique_id=757856657]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ki1vj")
+
+[node name="ShouldI" type="Label" parent="." unique_id=210320710]
+layout_mode = 0
+offset_top = 25.0
+offset_right = 1152.0
+offset_bottom = 88.0
+theme_override_font_sizes/font_size = 45
+text = "Shoud I ..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=598679719]
+layout_mode = 0
+offset_top = 107.0
+offset_right = 346.0
+offset_bottom = 645.0
+theme_override_constants/separation = 27
+alignment = 1
+
+[node name="Button" parent="VBoxContainer" unique_id=829152154 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "clean the dishes?"
+
+[node name="Button2" parent="VBoxContainer" unique_id=534428507 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "go and rest?"
+
+[node name="Button3" parent="VBoxContainer" unique_id=1286634546 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "buy that game?"
+
+[node name="Button4" parent="VBoxContainer" unique_id=2142953970 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "rob a bank?"
+
+[node name="Button5" parent="VBoxContainer" unique_id=1328080284 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "go to Godot more?"
+
+[node name="Button6" parent="VBoxContainer" unique_id=876970807 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "dress?"
+
+[node name="Button7" parent="VBoxContainer" unique_id=1795973117 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "have a footing?"
+
+[node name="Button8" parent="VBoxContainer" unique_id=2140865714 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "get married?"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." unique_id=962098008]
+layout_mode = 0
+offset_left = 402.0
+offset_top = 112.0
+offset_right = 748.0
+offset_bottom = 637.0
+theme_override_constants/separation = 27
+alignment = 1
+
+[node name="Button" parent="VBoxContainer2" unique_id=1947039017 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "get a cat?"
+
+[node name="Button2" parent="VBoxContainer2" unique_id=1456691148 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "go to restaurant?"
+
+[node name="Button3" parent="VBoxContainer2" unique_id=1358789119 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "ask for a raise?"
+
+[node name="Button4" parent="VBoxContainer2" unique_id=1715300753 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "go on holidays?"
+
+[node name="Button5" parent="VBoxContainer2" unique_id=517854608 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "go back on that game?"
+
+[node name="Button6" parent="VBoxContainer2" unique_id=335762903 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "sleep?"
+
+[node name="Button7" parent="VBoxContainer2" unique_id=2035623032 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "get fed?"
+
+[node name="Button8" parent="VBoxContainer2" unique_id=39197894 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "have a hot bath?"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="." unique_id=238922557]
+layout_mode = 0
+offset_left = 804.0
+offset_top = 111.0
+offset_right = 1150.0
+offset_bottom = 636.0
+theme_override_constants/separation = 27
+alignment = 1
+
+[node name="Button" parent="VBoxContainer3" unique_id=243527322 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "make a plan to rule the world?"
+
+[node name="Button2" parent="VBoxContainer3" unique_id=1847003977 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "go outside and touch grass?"
+
+[node name="Button3" parent="VBoxContainer3" unique_id=1483407558 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "get a drink?"
+
+[node name="Button4" parent="VBoxContainer3" unique_id=107536320 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "go on a ride?"
+
+[node name="Button5" parent="VBoxContainer3" unique_id=1110650639 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "bath?"
+
+[node name="Button6" parent="VBoxContainer3" unique_id=624762801 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "stop and watch a movie?"
+
+[node name="Button7" parent="VBoxContainer3" unique_id=1188654360 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "do a raclette?"
+
+[node name="Button8" parent="VBoxContainer3" unique_id=102525759 instance=ExtResource("2_6oayo")]
+layout_mode = 2
+text = "or should I not?"

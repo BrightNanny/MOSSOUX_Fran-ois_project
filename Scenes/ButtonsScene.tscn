@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cgvoqwwe8sws"]
+
+[ext_resource type="Script" uid="uid://cfrk724oli8g5" path="res://Script/Rules.gd" id="1_wgvo0"]
+
+[node name="GameRules" type="Control" unique_id=1426170520]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_wgvo0")
+
+[node name="PlayerChoices" type="HBoxContainer" parent="." unique_id=975962394]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 476.0
+offset_right = 1152.0
+offset_bottom = 568.0
+theme_override_constants/separation = 100
+alignment = 1
+
+[node name="Paper" type="Button" parent="PlayerChoices" unique_id=1347467278]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Paper"
+
+[node name="Stone" type="Button" parent="PlayerChoices" unique_id=1027466349]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Stone"
+
+[node name="Scissors" type="Button" parent="PlayerChoices" unique_id=1969634230]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Scissors"
+
+[node name="OrdinatorChoiceText" type="Label" parent="." unique_id=2124718793]
+layout_mode = 0
+offset_left = 281.0
+offset_top = 234.0
+offset_right = 849.0
+offset_bottom = 353.0
+theme_override_colors/font_color = Color(0.92629945, 2.5027991e-06, 1.540184e-06, 1)
+theme_override_font_sizes/font_size = 75
+
+[node name="GoQuestions" type="Button" parent="." unique_id=1826890958]
+layout_mode = 0
+offset_left = 1022.0
+offset_top = 588.0
+offset_right = 1152.0
+offset_bottom = 643.0
+text = "Go to questions"
+
+[node name="Credits" type="Label" parent="." unique_id=400055623]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 622.0
+offset_right = 342.0
+offset_bottom = 645.0
+theme_override_font_sizes/font_size = 13
+text = "credits: uroesch, Rock-Paper-Scissors, openclipart.org"

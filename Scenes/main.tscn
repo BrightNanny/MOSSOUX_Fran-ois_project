@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ch12byhhys5dr"]
+
+[ext_resource type="Script" uid="uid://wnf1s5a6eicq" path="res://Script/main.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://dfktnrhhh1l5p" path="res://Scenes/HUD.tscn" id="2_iagad"]
+[ext_resource type="PackedScene" uid="uid://cgvoqwwe8sws" path="res://Scenes/ButtonsScene.tscn" id="3_8gbba"]
+[ext_resource type="PackedScene" uid="uid://b3ktrinsrjgf" path="res://Scenes/QuestionsScene.tscn" id="5_kry3j"]
+[ext_resource type="Texture2D" uid="uid://6o3x4joe2s1p" path="res://Assets/rock-paper-scissors-800px.png" id="6_21xkr"]
+
+[node name="Main" type="Node" unique_id=19063388]
+script = ExtResource("1_8gbba")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=796576275]
+position = Vector2(571, 331)
+texture = ExtResource("6_21xkr")
+
+[node name="HUD" parent="." unique_id=1153007758 instance=ExtResource("2_iagad")]
+
+[node name="GameRules" parent="." unique_id=1426170520 instance=ExtResource("3_8gbba")]
+possible_choices = Array[String](["Paper", "Stone", "Scissors"])
+
+[node name="Control" parent="." unique_id=757856657 instance=ExtResource("5_kry3j")]

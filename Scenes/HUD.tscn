@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dfktnrhhh1l5p"]
+
+[ext_resource type="Script" uid="uid://ct6f8y0ahyk0y" path="res://Script/hud.gd" id="1_sd512"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1153007758]
+script = ExtResource("1_sd512")
+
+[node name="PlayerScore" type="Label" parent="." unique_id=2052610989]
+anchors_preset = -1
+anchor_left = -0.07986111
+anchor_right = -0.07986111
+offset_left = 97.0
+offset_top = 1.0
+offset_right = 329.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 30
+text = "Player:"
+metadata/_edit_use_anchors_ = true
+
+[node name="ComputerScore" type="Label" parent="." unique_id=1396478089]
+anchors_preset = -1
+anchor_left = 0.09288195
+anchor_right = 0.09288195
+offset_left = 834.0
+offset_top = 4.0
+offset_right = 1151.0
+offset_bottom = 73.0
+theme_override_font_sizes/font_size = 30
+text = "Computer:"
+metadata/_edit_use_anchors_ = true
